@@ -1,0 +1,32 @@
+:root{--bg:#07080c;--card:#11131b;--ink:#eef0f6;--soft:#a5abbd;--cyan:#16d3f0;--violet:#8b3cf0;--line:#232737}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Red Hat Text",system-ui,sans-serif}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.1;margin:0 0 12px}
+a{color:var(--cyan)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line)}
+nav{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;padding:14px 0}
+nav .marca{font:800 20px "Red Hat Display",sans-serif;color:var(--ink);text-decoration:none;letter-spacing:.04em}
+nav .links{display:flex;flex-wrap:wrap;gap:16px}
+nav .links a{color:var(--soft);text-decoration:none}
+nav .links a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center;padding:56px 0}
+.hero h1{font-size:clamp(34px,5vw,52px)}
+.hero p{color:var(--soft);font-size:18px}
+.hero img{width:100%;border-radius:18px}
+.grad{background:linear-gradient(90deg,var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:10px;font-weight:700;text-decoration:none}
+.btn.p{background:linear-gradient(90deg,var(--cyan),var(--violet));color:#07080c}
+.btn.s{border:2px solid var(--line);color:var(--ink)}
+section{padding:36px 0;border-top:1px solid var(--line)}
+section h2{font-size:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{font-size:19px}.card p,.card li{color:var(--soft);margin:0}
+ol.pasos{padding-left:22px}ol.pasos li{margin:10px 0}
+table{width:100%;border-collapse:collapse}td,th{padding:10px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--soft);font-weight:600}
+.nota{border-left:4px solid var(--violet);background:var(--card);padding:14px 18px;border-radius:0 12px 12px 0;color:var(--soft)}
+footer{color:var(--soft);font-size:14px;padding:28px 0;border-top:1px solid var(--line);text-align:center}
+.num{white-space:nowrap}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr);padding:32px 0}}
