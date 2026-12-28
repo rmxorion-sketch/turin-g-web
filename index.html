@@ -442,7 +442,7 @@ footer a{color:#fff}
 
   const rows = document.getElementById("spei-rows");
   const ok = SPEI.banco && SPEI.titular && SPEI.clabe;
-  if (ok) {
+  const showSpei = () => {
     rows.innerHTML = [["Banco", SPEI.banco], ["Titular", SPEI.titular], ["CLABE", SPEI.clabe]]
       .map(([a, b]) => `<div class="row"><span>${a}</span><strong></strong></div>`).join("") +
       '<button class="btn p" id="copy">Copiar CLABE</button>';
@@ -454,6 +454,10 @@ footer a{color:#fff}
       catch (e) { b.textContent = "Cópiala a mano"; }
       setTimeout(() => b.textContent = "Copiar CLABE", 2500);
     });
+  };
+  if (ok) {
+    rows.innerHTML = '<p style="margin:0 0 14px;color:var(--soft)">Los datos de la cuenta se muestran solo cuando los pides.</p><button class="btn p" id="show-spei">Ver datos para transferencia</button>';
+    document.getElementById("show-spei").addEventListener("click", showSpei);
   } else {
     rows.innerHTML = '<p style="margin:0 0 14px;color:var(--soft)">Escríbenos por WhatsApp y te mandamos los datos de la cuenta para tu transferencia.</p>' +
       `<a class="btn p" href="${WA}Hola%2C%20me%20pasas%20los%20datos%20para%20transferencia%20SPEI%3F">Pedir datos de transferencia</a>`;
