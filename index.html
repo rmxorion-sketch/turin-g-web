@@ -1,37 +1,472 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TURIN-G · Robótica que se programa con palabras</title>
-<meta name="description" content="TURIN-G: plataforma de robótica educativa. Describe en español lo que quieres que haga tu proyecto y la inteligencia artificial genera el programa.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="/estilo.css"><link rel="icon" href="/logo.png"></head>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TURIN-G</title>
+<meta name="claude:search" content="Página de producto de TURIN-G, una plataforma de robótica educativa que se programa describiendo en español lo que quieres que haga. Muestra cómo funciona, el contenido y precio del kit, los paquetes de recarga de consultas con pago por transferencia, descargas del manual y la app para Android, talleres para escuelas y preguntas frecuentes. Diseño magenta brillante con una ilustración animada de la placa y sus módulos, y T-Bot, un robot mascota que funciona como asistente con accesos rápidos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#140a12);--ink:light-dark(#1a0d16,#f6ecf2);--soft:light-dark(#5e4f59,#c4b2bd);--mg:#e0218a;--mg2:light-dark(#fde6f2,#2a1022);--blue:#2457d6;--sun:#ffd23f;--card:light-dark(#fff,#1d0f1a);--line:light-dark(#efdde8,#3a2233)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:17px;color:var(--soft);max-width:40em;margin:0 0 28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:inherit}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.p{background:var(--mg);color:#fff}.s{background:transparent;color:inherit;border:2px solid currentColor}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
 <body>
-<header><div class="wrap"><nav><a class="marca" href="/">TURIN-G</a>
-<div class="links"><a href="#que-es">Qué es</a><a href="/manual/">Manual</a><a href="#escuelas">Escuelas</a><a href="#contacto">Contacto</a></div></nav></div></header>
-<main class="wrap">
-<div class="hero"><div>
-<h1>Robótica que se programa <span class="grad">con palabras</span></h1>
-<p>Conecta los módulos con cable tipo teléfono, describe en español lo que quieres que haga tu proyecto y la inteligencia artificial genera el programa. Sin soldar y sin escribir código.</p>
-<div class="btns"><a class="btn p" href="https://wa.me/524521794504?text=Hola%2C%20me%20interesa%20el%20kit%20TURIN-G">Quiero un kit</a><a class="btn s" href="/manual/">Ver el manual</a></div>
-</div><img src="/logo.png" alt="Logotipo de TURIN-G"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="tbot" viewBox="-10 -5 380 425">
+  <defs>
+    <path id="tb-claw" d="M-17,-2 Q-17,-6 -13,-6 L13,-6 Q17,-6 17,-2 L21,20 Q21,24 17,24 L12,24 Q9,24 9,21 L8,11 L-8,11 L-9,21 Q-9,24 -12,24 L-17,24 Q-21,24 -21,20 Z"/>
+  </defs>
+  <ellipse cx="225" cy="412" rx="110" ry="8" fill="#000" opacity=".12"/>
+  <!-- brazo izquierdo -->
+  <g>
+    <path d="M160,302 C132,316 120,346 123,378" fill="none" stroke="#c9cbca" stroke-width="22" stroke-linecap="round"/>
+    <path d="M160,302 C132,316 120,346 123,378" fill="none" stroke="#e6e7e6" stroke-width="17" stroke-linecap="round"/>
+    <use href="#tb-claw" transform="translate(123,384) rotate(4)" fill="#e6e7e6" stroke="#c9cbca" stroke-width="2.5"/>
+  </g>
+  <!-- brazo derecho (saluda de vez en cuando) -->
+  <g>
+    <path d="M292,292 C322,300 342,318 350,344" fill="none" stroke="#c9cbca" stroke-width="22" stroke-linecap="round"/>
+    <path d="M292,292 C322,300 342,318 350,344" fill="none" stroke="#e6e7e6" stroke-width="17" stroke-linecap="round"/>
+    <use href="#tb-claw" transform="translate(352,350) rotate(-14)" fill="#e6e7e6" stroke="#c9cbca" stroke-width="2.5"/>
+    <animateTransform attributeName="transform" type="rotate" values="0 292 292;0 292 292;-28 292 292;-14 292 292;-28 292 292;0 292 292" keyTimes="0;.55;.68;.76;.84;1" dur="5s" repeatCount="indefinite"/>
+  </g>
+  <!-- cuerpo -->
+  <path d="M150,264 L278,238 Q287,236 288,245 L307,370 Q308,379 300,381 L248,395 Q240,397 232,395 L187,386 Q179,384 177,376 L153,281 Q151,272 150,264 Z" fill="#e6e7e6" stroke="#c9cbca" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M180,372 L188,386 L232,395 Q240,397 248,395 L300,381 Q308,379 307,370 L304,350 Q300,368 250,378 Q215,384 180,372 Z" fill="#dadbda"/>
+  <path d="M204,300 Q202,292 211,291 L245,286 Q254,285 255,294 L265,362 Q267,372 257,373 L223,377 Q213,378 212,368 Z" fill="#d1d2d1"/>
+  <path d="M246,292 L226,334 L241,330 L222,374" fill="none" stroke="#f4f5f4" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#d1d2d1" stroke="#a9abaa" stroke-width="1.6">
+    <circle cx="172" cy="282" r="7"/><circle cx="266" cy="259" r="7"/><circle cx="240" cy="384" r="6"/>
+  </g>
+  <g stroke="#8f9190" stroke-width="2" stroke-linecap="round">
+    <path d="M168,286 L176,278"/><path d="M262,263 L270,255"/><path d="M236,388 L244,380"/>
+  </g>
+  <!-- antena -->
+  <path d="M152,30 L158,58" stroke="#c9cbca" stroke-width="11" stroke-linecap="round"/>
+  <path d="M152,30 L158,58" stroke="#e6e7e6" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="151" cy="18" r="17" fill="#e6e7e6" stroke="#c9cbca" stroke-width="2.5"/>
+  <circle cx="145" cy="12" r="5" fill="#fff" opacity=".8"/>
+  <!-- cabeza -->
+  <g>
+    <path d="M8,86 Q10,72 30,69 L170,47 L328,37 Q344,36 346,51 L354,136 Q356,152 343,160 L222,228 Q214,233 200,233 L64,235 Q48,235 42,222 L4,110 Q2,94 8,86 Z" fill="#e6e7e6" stroke="#c9cbca" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M24,168 L42,222 Q48,235 64,235 L200,233 Q214,233 222,229 L342,159 Q352,152 353,138 L350,150 Q300,190 220,214 Q140,232 60,222 Q34,214 24,168 Z" fill="#dadbda"/>
+    <path d="M44,140 Q42,128 53,126 L294,82 Q310,79 312,94 L315,112 Q317,122 306,124 L68,170 Q56,172 53,161 Z" fill="#d1d2d1"/>
+    <path d="M64,134 L290,92" stroke="#dedfde" stroke-width="4" stroke-linecap="round"/>
+    <g fill="#1b1b1b">
+      <path d="M137,123 L143.5,121.4 L148.5,143.4 L142,145 Z"><animate attributeName="d" values="M137,123 L143.5,121.4 L148.5,143.4 L142,145 Z;M137,123 L143.5,121.4 L148.5,143.4 L142,145 Z;M140,133 L146.5,131.4 L147.5,135.4 L141,137 Z;M137,123 L143.5,121.4 L148.5,143.4 L142,145 Z;M137,123 L143.5,121.4 L148.5,143.4 L142,145 Z" keyTimes="0;.9;.94;.98;1" dur="4s" repeatCount="indefinite"/></path>
+      <path d="M212,110 L218.5,108.4 L223.5,130.4 L217,132 Z"><animate attributeName="d" values="M212,110 L218.5,108.4 L223.5,130.4 L217,132 Z;M212,110 L218.5,108.4 L223.5,130.4 L217,132 Z;M215,120 L221.5,118.4 L222.5,122.4 L216,124 Z;M212,110 L218.5,108.4 L223.5,130.4 L217,132 Z;M212,110 L218.5,108.4 L223.5,130.4 L217,132 Z" keyTimes="0;.9;.94;.98;1" dur="4s" repeatCount="indefinite"/></path>
+    </g>
+  </g>
+</symbol></svg>
 
-<section id="que-es"><h2>Qué es TURIN-G</h2>
-<div class="grid">
-<div class="card"><h3>Plug-and-play</h3><p>Placa basada en ESP32 con 12 puertos. Cada módulo se conecta con un cable tipo teléfono.</p></div>
-<div class="card"><h3>Programa con palabras</h3><p>Escribes qué quieres que haga tu proyecto y la IA genera el programa por ti.</p></div>
-<div class="card"><h3>Para aprender jugando</h3><p>Luces, botones, perilla, sonido, pantalla y motores para armar proyectos desde el primer día.</p></div>
-</div></section>
+<style>
+nav{position:sticky;top:0;z-index:5;background:light-dark(rgba(255,255,255,.94),rgba(20,10,18,.94));border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:none}
+.logo{font:800 22px Sora,sans-serif;color:var(--mg);text-decoration:none;white-space:nowrap}
+.links{display:flex;gap:18px;overflow-x:auto;flex:1}
+.links a{color:var(--ink);text-decoration:none;font-weight:500;white-space:nowrap;padding:10px 0}
+.links a:hover{color:var(--mg)}
+nav .btn{min-height:40px;padding:0 16px;flex:none}
+@media(max-width:760px){.links{display:none}nav .wrap{justify-content:space-between}}
+</style>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#inicio">TURIN-G</a>
+    <div class="links">
+      <a href="#como">Cómo funciona</a><a href="#kit">El kit</a><a href="#recargas">Recargas</a><a href="#descargas">Descargas</a><a href="#escuelas">Escuelas</a><a href="#preguntas">Preguntas</a>
+    </div>
+    <a class="btn p" id="nav-wa" href="https://wa.me/524521794504?text=Hola%2C%20me%20interesa%20TURIN-G">WhatsApp</a>
+  </div>
+</nav>
 
-<section id="escuelas"><h2>Para escuelas</h2>
-<p>Damos talleres de TURIN-G en escuelas y llevamos el equipo. Si quieres un taller en la tuya, escríbenos.</p>
-<div class="btns"><a class="btn p" href="https://wa.me/524521794504?text=Hola%2C%20quiero%20solicitar%20un%20taller%20de%20TURIN-G%20en%20mi%20escuela">Solicita un taller</a></div>
-<p class="nota" style="margin-top:20px">Próximamente: app móvil, conexión WiFi y catálogo de proyectos.</p></section>
+<style>
+.hero{background:var(--mg);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero .by{font-weight:600;color:#ffe0ef;margin-bottom:14px}
+.hero h1{font-size:clamp(38px,5.4vw,52px);font-weight:800}
+.hero p{font-size:18px;color:#ffe9f4;max-width:30em;margin:18px 0 26px}
+.hero .p{background:#1a0d16}.hero .s{color:#fff}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.art{width:100%;height:auto;display:block}
+.note{font-size:14px;color:#ffd6eb;margin-top:16px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <div class="by">Robótica educativa · Presentado por Teslatron</div>
+      <h1>Dile qué quieres. <span style="white-space:nowrap">TURIN-G</span> lo programa.</h1>
+      <p>Conecta los módulos, escribe en español lo que quieres que haga tu proyecto y la inteligencia artificial crea el programa. Tu celular lo carga por Bluetooth, sin cables ni computadora.</p>
+      <div class="acts">
+        <a class="btn p" id="hero-buy" href="#kit">Comprar el kit · $1,800</a>
+        <a class="btn s" href="#recargas">Recargar consultas</a>
+      </div>
+      <div class="note">App para Android · Hecho en Uruapan, Michoacán</div>
+    </div>
+    <svg class="art" viewBox="0 0 560 420" role="img" aria-label="Un celular manda una idea escrita por Bluetooth a la placa TURIN-G, conectada a un LED, un buzzer, un botón y un motor con llanta">
+      <defs>
+        <linearGradient id="acr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3d74ee"/><stop offset="1" stop-color="#1c46b8"/></linearGradient>
+        <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#f6e9f1"/></linearGradient>
+      </defs>
+      <ellipse cx="300" cy="388" rx="250" ry="18" fill="#000" opacity=".16"/>
+      <g fill="none" stroke="#1a0d16" stroke-width="6" stroke-linecap="round" opacity=".85">
+        <path d="M262 232 C230 232 220 300 160 310"/>
+        <path d="M300 268 C300 310 290 330 262 344"/>
+        <path d="M400 268 C410 315 430 320 455 330"/>
+        <path d="M480 210 C510 200 520 160 515 130"/>
+      </g>
+      <g>
+        <rect x="246" y="150" width="270" height="130" rx="14" fill="#10265f" transform="translate(6 8)" opacity=".5"/>
+        <rect x="246" y="150" width="270" height="130" rx="14" fill="url(#acr)"/>
+        <rect x="246" y="150" width="270" height="18" rx="9" fill="#fff" opacity=".18"/>
+        <g fill="#e9eef8"><rect x="266" y="172" width="22" height="16" rx="3"/><rect x="296" y="172" width="22" height="16" rx="3"/><rect x="326" y="172" width="22" height="16" rx="3"/><rect x="356" y="172" width="22" height="16" rx="3"/><rect x="386" y="172" width="22" height="16" rx="3"/><rect x="416" y="172" width="22" height="16" rx="3"/></g>
+        <g fill="#2b3550"><rect x="271" y="176" width="12" height="7"/><rect x="301" y="176" width="12" height="7"/><rect x="331" y="176" width="12" height="7"/><rect x="361" y="176" width="12" height="7"/><rect x="391" y="176" width="12" height="7"/><rect x="421" y="176" width="12" height="7"/></g>
+        <g><circle cx="470" cy="190" r="9" fill="#f4f4f4"/><circle cx="494" cy="190" r="9" fill="#d23a3a"/><circle cx="470" cy="214" r="9" fill="#f4f4f4"/><circle cx="494" cy="214" r="9" fill="#d23a3a"/></g>
+        <rect x="286" y="210" width="150" height="40" rx="6" fill="#0d1d4a"/>
+        <text x="361" y="236" text-anchor="middle" fill="#ffd23f" font-family="Sora,sans-serif" font-weight="800" font-size="20">TURIN-G</text>
+      </g>
+      <g>
+        <circle cx="150" cy="318" r="30" fill="#1a0d16"/><circle cx="150" cy="318" r="20" fill="#3ad16b"><animate attributeName="fill" values="#3ad16b;#3ad16b;#2a3a2e;#2a3a2e" keyTimes="0;.5;.5;1" dur="1s" repeatCount="indefinite" calcMode="discrete"/></circle><circle cx="143" cy="311" r="6" fill="#c9ffd9"/>
+        <rect x="236" y="336" width="56" height="34" rx="8" fill="#1a0d16"/><circle cx="264" cy="353" r="11" fill="#ffd23f"/>
+        <rect x="450" y="318" width="80" height="40" rx="6" fill="#ffd23f"/><circle cx="470" cy="368" r="26" fill="#1a0d16"/><g stroke="#ffd23f" stroke-width="4" stroke-linecap="round"><path d="M470 348v40M450 368h40"/><animateTransform attributeName="transform" type="rotate" from="0 470 368" to="360 470 368" dur="1.4s" repeatCount="indefinite"/></g><circle cx="470" cy="368" r="8" fill="#ffd23f"/>
+        <circle cx="514" cy="118" r="20" fill="#1a0d16"/><circle cx="514" cy="118" r="11" fill="#e0218a" stroke="#fff" stroke-width="3"/>
+      </g>
+      <g font-family="Inter,sans-serif" font-size="14" font-weight="600" fill="#fff">
+        <text x="150" y="368" text-anchor="middle">LED</text>
+        <text x="264" y="392" text-anchor="middle">Buzzer</text>
+        <text x="514" y="86" text-anchor="middle">Botón</text>
+        <text x="490" y="410" text-anchor="middle">Motor</text>
+      </g>
+      <g>
+        <rect x="24" y="22" width="170" height="270" rx="26" fill="#1a0d16"/>
+        <rect x="34" y="40" width="150" height="234" rx="16" fill="url(#scr)"/>
+        <rect x="48" y="58" width="122" height="78" rx="12" fill="#e0218a"/>
+        <text id="idea" font-family="Inter,sans-serif" font-size="12.5" fill="#fff" font-weight="500"><tspan x="58" y="80">Que el LED se</tspan><tspan x="58" y="97">prenda cuando</tspan><tspan x="58" y="114">presione el botón</tspan></text>
+        <rect x="48" y="150" width="122" height="10" rx="5" fill="#ead3e0"/><rect x="48" y="150" width="84" height="10" rx="5" fill="#2457d6"><animate attributeName="width" values="6;122;122" keyTimes="0;.8;1" dur="4s" repeatCount="indefinite"/></rect>
+        <text x="48" y="182" font-family="Inter,sans-serif" font-size="12" fill="#5e4f59">Creando programa…</text>
+        <rect x="48" y="230" width="122" height="30" rx="10" fill="#1a0d16"/>
+        <text x="109" y="250" text-anchor="middle" font-family="Sora,sans-serif" font-size="13" font-weight="800" fill="#fff">Cargar</text>
+      </g>
+      <g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M206 160 q14 14 0 28"><animate attributeName="opacity" values="1;.2;1" dur="1.2s" repeatCount="indefinite"/></path><path d="M218 148 q26 26 0 52"><animate attributeName="opacity" values="1;.2;1" dur="1.2s" begin=".2s" repeatCount="indefinite"/></path><path d="M230 136 q38 38 0 76"><animate attributeName="opacity" values=".7;.1;.7" dur="1.2s" begin=".4s" repeatCount="indefinite"/></path></g>
+    </svg>
+  </div>
+</header>
 
-<section id="contacto"><h2>Contacto y dónde comprar</h2>
-<div class="grid">
-<div class="card"><h3>WhatsApp</h3><p><a href="https://wa.me/524521794504">452 179 45 04</a><br>Lunes a viernes, 10:00 a 18:00 h</p></div>
-<div class="card"><h3>Correo</h3><p><a href="mailto:contacto@turin-g.com">contacto@turin-g.com</a><br><a href="mailto:soporte@turin-g.com">soporte@turin-g.com</a></p></div>
-<div class="card"><h3>Distribuidor</h3><p>Electrónica Michoacán, Uruapan</p></div>
-</div></section>
-</main>
-<footer>TURIN-G · Desarrollado por Orion Ramírez · Teslatron · Uruapan, Michoacán</footer>
-</body></html>
+<style>
+.guide{display:grid;grid-template-columns:minmax(90px,150px) minmax(0,1fr);gap:clamp(14px,3vw,32px);align-items:center;margin-bottom:30px}
+.gbot{width:100%;height:auto;aspect-ratio:380/425;animation:float 3.4s ease-in-out infinite}
+@media(max-width:600px){.guide{grid-template-columns:minmax(0,1fr)}.gbot{width:96px}.bub::before{display:none}}
+.guide .lead{margin-bottom:14px}
+.bub{position:relative;background:var(--mg2);border-radius:16px;padding:14px 18px;max-width:36em}
+.bub::before{content:"";position:absolute;left:-10px;top:18px;border:10px solid transparent;border-left:0;border-right-color:var(--mg2)}
+.step,.pack,.dlc,.aw,.parts li{transition:transform .2s,box-shadow .2s}
+.step:hover,.pack:hover,.dlc:hover,.aw:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(224,33,138,.18)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
+.step{background:var(--mg2);border-radius:18px;padding:24px}
+.step b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--mg);color:#fff;font:800 20px Sora,sans-serif;margin-bottom:14px}
+.step h3{font-size:22px;margin-bottom:6px}.step p{margin:0;color:var(--soft)}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.tabs span{border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;font-weight:500}
+.tabs strong{color:var(--mg)}
+</style>
+<section class="band" id="como">
+  <div class="wrap">
+    <div class="guide">
+      <svg class="gbot" viewBox="-10 -5 380 425" aria-hidden="true"><use href="#tbot" x="-10" y="-5" width="380" height="425"/></svg>
+      <div>
+        <h2>Del texto al robot en tres pasos</h2>
+        <p class="lead">No necesitas saber programar. Si ya programas, también puedes cargar tu propio código.</p>
+        <div class="bub">Soy <b>T-Bot</b>, la mascota de Teslatron. Te acompaño desde que conectas tu primer módulo hasta tu proyecto terminado.</div>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step"><b>1</b><h3>Conecta</h3><p>Los módulos se conectan con cable tipo teléfono y los motores con RCA. La app te dice en qué puerto va cada uno.</p></div>
+      <div class="step"><b>2</b><h3>Describe</h3><p>Escribe en español lo que quieres. La inteligencia artificial arma el programa y el servidor lo compila.</p></div>
+      <div class="step"><b>3</b><h3>Carga y juega</h3><p>El celular lo manda a tu TURIN-G por Bluetooth. ¿No salió como querías? Pídele una mejora.</p></div>
+    </div>
+    <div class="tabs">
+      <span><strong>Crear</strong> con IA</span><span><strong>Mejorar</strong> tus proyectos</span><span><strong>Control</strong> desde el celular</span><span><strong>Galería</strong> de la comunidad</span><span><strong>Mis proyectos</strong> guardados</span><span><strong>Programar</strong> tu propio código</span>
+    </div>
+  </div>
+</section>
+
+<style>
+.kit{background:#1a0d16;color:#f6ecf2}
+.kit .lead{color:#cdb9c6}
+.kgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:start}
+.parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin:0;padding:0;list-style:none}
+.parts li{background:#2a1724;border-radius:14px;padding:14px 16px}
+.parts b{display:block;font-family:Sora,sans-serif;font-size:17px;margin-bottom:2px}
+.parts span{color:#cdb9c6;font-size:15px}
+.price{background:var(--mg);color:#fff;border-radius:20px;padding:26px}
+.price .big{font:800 clamp(44px,6vw,60px)/1 Sora,sans-serif;margin:6px 0 4px}
+.price ul{padding-left:20px;margin:14px 0 20px}.price li{margin:4px 0}
+.price .btn{background:#1a0d16;color:#fff;width:100%}
+.price small{display:block;margin-top:12px;color:#ffe0ef;font-size:14px}
+@media(max-width:820px){.kgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band kit" id="kit">
+  <div class="wrap">
+    <h2>Todo lo que trae el kit</h2>
+    <p class="lead">Llega en su caja de madera cortada a láser, con un lugar para cada pieza.</p>
+    <div class="kgrid">
+      <ul class="parts">
+        <li><b>Placa TURIN-G</b><span>El cerebro, en su carcasa: 12 puertos para módulos y 4 salidas para motores</span></li>
+        <li><b>Pantalla LCD</b><span>Textos y números</span></li>
+        <li><b>3 LEDs</b><span>Luces para semáforos, avisos y efectos</span></li>
+        <li><b>Buzzer</b><span>Sonidos y alarmas</span></li>
+        <li><b>Perilla</b><span>Ajusta velocidad, volumen y más</span></li>
+        <li><b>2 botones</b><span>Para que tu proyecto reaccione</span></li>
+        <li><b>2 motores con llanta</b><span>Carritos, ventiladores y todo lo que se mueve</span></li>
+        <li><b>Cables</b><span>Tipo teléfono y RCA</span></li>
+      </ul>
+      <div class="price">
+        <div>Kit TURIN-G</div>
+        <div class="big">$1,800</div>
+        <div>pesos mexicanos</div>
+        <ul>
+          <li>Incluye consultas de IA para tus primeros proyectos</li>
+          <li>Se alimenta con un cable USB-C (no incluido) y cualquier cargador o power bank</li>
+          <li>App para celulares y tabletas Android</li>
+        </ul>
+        <a class="btn" id="kit-buy" href="https://wa.me/524521794504?text=Hola%2C%20quiero%20comprar%20un%20kit%20TURIN-G">Pedir mi kit por WhatsApp</a>
+        <small>Pago por transferencia SPEI. Te confirmamos la entrega por WhatsApp.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tip{display:flex;gap:14px;align-items:center;background:var(--mg2);border-radius:16px;padding:12px 18px;margin-bottom:22px}.tip svg{width:52px;height:66px;flex:none}.tip p{margin:0}
+.packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;margin-bottom:34px}
+.pack{border:2px solid var(--line);border-radius:18px;padding:22px;background:var(--card)}
+.pack.top{border-color:var(--mg)}
+.pack .n{font:800 40px/1 Sora,sans-serif}
+.pack .u{color:var(--soft);margin-bottom:12px}
+.pack .c{font:800 28px Sora,sans-serif;color:var(--mg)}
+.pack .e{color:var(--soft);font-size:14px}
+.pack .tag{display:inline-block;background:var(--mg);color:#fff;border-radius:999px;font-size:13px;font-weight:600;padding:3px 10px;margin-bottom:10px}
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.how ol{margin:0;padding-left:22px}.how li{margin:0 0 12px}
+.spei{background:var(--mg2);border-radius:18px;padding:22px}
+.spei h3{font-size:20px;margin-bottom:12px}
+.row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 0;border-bottom:1px solid var(--line)}
+.row span{color:var(--soft)}.row strong{overflow-wrap:anywhere}
+.spei .btn{margin-top:14px}
+@media(max-width:820px){.how{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="recargas">
+  <div class="wrap">
+    <h2>Recarga tus consultas</h2>
+    <p class="lead">Cada proyecto nuevo que crea la IA usa 1 consulta. La primera mejora de cada proyecto es gratis, y volver a cargar un proyecto guardado o de la Galería no gasta nada.</p>
+    <div class="tip"><svg viewBox="-10 -5 380 425" aria-hidden="true"><use href="#tbot" x="-10" y="-5" width="380" height="425"/></svg><p><b>Tip de T-Bot:</b> antes de pagar, copia tu código TG- en la pestaña Crear de la app. Así tu recarga llega al TURIN-G correcto.</p></div>
+    <div class="packs" id="packs"></div>
+    <div class="how">
+      <div>
+        <h3 style="font-size:22px;margin-bottom:14px">Cómo recargar</h3>
+        <ol>
+          <li>En la app, pestaña <b>Crear</b>, toca <b>"Copiar código TG-…"</b>. Es el número de serie de tu TURIN-G.</li>
+          <li>Haz la transferencia SPEI por el monto de tu paquete. En el concepto escribe tu código TG-.</li>
+          <li>Mándanos por WhatsApp tu código y el comprobante. Te avisamos cuando tus consultas estén cargadas.</li>
+        </ol>
+        <a class="btn p" id="rec-wa" href="https://wa.me/524521794504?text=Hola%2C%20quiero%20recargar%20consultas.%20Mi%20c%C3%B3digo%20es%20TG-">Enviar comprobante por WhatsApp</a>
+      </div>
+      <div class="spei" id="spei">
+        <h3>Datos para transferencia SPEI</h3>
+        <div id="spei-rows"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.dl{background:var(--mg2)}
+.dls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.dlc{background:var(--card);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.dlc h3{font-size:22px}.dlc p{margin:0;color:var(--soft);flex:1}
+.dlc .btn{align-self:flex-start}
+.ico{width:52px;height:52px}
+</style>
+<section class="band dl" id="descargas">
+  <div class="wrap">
+    <h2>Descargas</h2>
+    <p class="lead">Todo lo que necesitas para empezar.</p>
+    <div class="dls">
+      <div class="dlc">
+        <svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><rect x="8" y="4" width="36" height="44" rx="5" fill="#e0218a"/><rect x="15" y="14" width="22" height="4" rx="2" fill="#fff"/><rect x="15" y="23" width="22" height="4" rx="2" fill="#fff"/><rect x="15" y="32" width="14" height="4" rx="2" fill="#fff"/></svg>
+        <h3>Manual de usuario</h3>
+        <p>Cómo instalar la app, emparejar tu TURIN-G, conectar los módulos, crear proyectos, recargar consultas y usar el modo rescate. PDF, 5 páginas.</p>
+        <a class="btn p" id="dl-manual" href="#">Descargar manual (PDF)</a>
+      </div>
+      <div class="dlc">
+        <svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><rect x="12" y="2" width="28" height="48" rx="6" fill="#1a0d16"/><rect x="16" y="8" width="20" height="34" rx="3" fill="#e0218a"/><path d="M26 16v14m-6-6 6 6 6-6" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>App TURIN-G para Android</h3>
+        <p>Al instalarla, Android te pedirá permiso para instalar apps de esta fuente: acéptalo solo para esta instalación. Por ahora no hay versión para iPhone.</p>
+        <a class="btn p" id="dl-apk" href="#">Descargar app (APK)</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.esc .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:center}
+.awards{display:grid;gap:12px}
+.aw{display:flex;gap:16px;align-items:center;border:2px solid var(--line);border-radius:16px;padding:16px 18px}
+.aw b{font:800 30px/1 Sora,sans-serif;color:var(--mg);flex:none;width:64px}
+.aw span{color:var(--soft)}
+@media(max-width:820px){.esc .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band esc" id="escuelas">
+  <div class="wrap">
+    <div>
+      <h2>TURIN-G en tu escuela</h2>
+      <p class="lead">Damos talleres de robótica con TURIN-G para escuelas y grupos: los alumnos describen su idea, la ven funcionar el mismo día y se llevan las ganas de seguir creando.</p>
+      <a class="btn p" id="esc-wa" href="https://wa.me/524521794504?text=Hola%2C%20quiero%20solicitar%20un%20taller%20de%20TURIN-G%20en%20mi%20escuela">Solicita un taller</a>
+    </div>
+    <div class="awards">
+      <div class="aw"><b>1.º</b><span>Encuentro Estatal de Robótica del ICTI Michoacán, 2025</span></div>
+      <div class="aw"><b>2.º</b><span>Encuentro Estatal de Robótica del ICTI Michoacán, 2026 · área Internet de las Cosas</span></div>
+      <div class="aw"><b>2.º</b><span>Teslatron: lugar nacional en innovación tecnológica, CONACYT 2015</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq{background:var(--mg2)}
+.faq .wrap{max-width:860px}
+details{background:var(--card);border-radius:14px;margin-bottom:10px;padding:0 20px}
+summary{cursor:pointer;font:600 18px Sora,sans-serif;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";color:var(--mg);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 18px;color:var(--soft)}
+</style>
+<section class="band faq" id="preguntas">
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <details><summary>¿Necesito saber programar?</summary><p>No. Describes en español lo que quieres y la IA crea el programa. Si ya sabes programar, en la pestaña Programar puedes cargar tu propio código o un archivo .bin.</p></details>
+    <details><summary>¿Funciona en iPhone?</summary><p>Por ahora no. La app funciona en celulares y tabletas Android.</p></details>
+    <details><summary>¿Necesito internet?</summary><p>Sí, para crear, mejorar y compilar programas, y para la Galería y Mis proyectos. La pestaña Control funciona sin internet.</p></details>
+    <details><summary>¿Qué pasa si se me acaban las consultas?</summary><p>Puedes recargar cuando quieras. Mientras tanto puedes seguir usando Control y Programar, y volver a cargar proyectos guardados o de la Galería, que no gastan consultas.</p></details>
+    <details><summary>¿Necesito computadora?</summary><p>No. Todo se hace desde el celular: crear, compilar y cargar por Bluetooth.</p></details>
+    <details><summary>¿Cómo lo conecto a la corriente?</summary><p>Con un cable USB-C y cualquier cargador de celular o power bank.</p></details>
+    <details><summary>¿Y si un programa se traba?</summary><p>Usa el modo rescate: enciende el TURIN-G y en los primeros 2 segundos presiona el botón BOOT con un clip. Viene explicado en el manual.</p></details>
+  </div>
+</section>
+
+<style>
+.tb-fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:16px;z-index:20;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.tb-btn{width:96px;height:107px;border:0;background:none;padding:0;cursor:pointer;filter:drop-shadow(0 6px 10px rgba(0,0,0,.25));animation:float 3s ease-in-out infinite}
+.tb-btn svg{width:100%;height:100%}
+@media(max-width:600px){.tb-btn{width:72px;height:80px}.tb-say{font-size:14px}}
+.tb-say{background:var(--card);color:var(--ink);border:2px solid var(--mg);border-radius:16px 16px 4px 16px;padding:10px 14px;max-width:240px;font-weight:500;box-shadow:0 8px 24px rgba(0,0,0,.15)}
+.tb-panel{background:var(--card);border:2px solid var(--mg);border-radius:18px;padding:16px;width:min(300px,calc(100vw - 32px));box-shadow:0 12px 32px rgba(0,0,0,.2)}
+.tb-panel[hidden],.tb-say[hidden]{display:none}
+.tb-panel b{display:block;font:800 18px Sora,sans-serif;margin-bottom:4px}
+.tb-panel p{margin:0 0 12px;color:var(--soft);font-size:15px}
+.tb-panel a{display:flex;align-items:center;min-height:44px;padding:0 14px;margin-top:8px;border-radius:12px;background:var(--mg2);color:var(--ink);text-decoration:none;font-weight:600}
+.tb-panel a:hover{background:var(--mg);color:#fff}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+</style>
+<div class="tb-fab">
+  <div class="tb-panel" id="tb-panel" hidden>
+    <b>¡Hola! Soy T-Bot</b>
+    <p>Te acompaño en cada paso con TURIN-G. ¿Qué necesitas?</p>
+    <a href="#kit">Quiero comprar un kit</a>
+    <a href="#recargas">Recargar mis consultas</a>
+    <a href="#descargas">Descargar la app o el manual</a>
+    <a href="#preguntas">Tengo una duda</a>
+    <a id="tb-wa" href="https://wa.me/524521794504?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20TURIN-G">Hablar con una persona</a>
+  </div>
+  <div class="tb-say" id="tb-say">¡Hola! Soy T-Bot. ¿Te ayudo?</div>
+  <button class="tb-btn" id="tb-btn" aria-label="Abrir ayuda de T-Bot" aria-expanded="false" aria-controls="tb-panel"><svg viewBox="-10 -5 380 425"><use href="#tbot" x="-10" y="-5" width="380" height="425"/></svg></button>
+</div>
+
+<style>
+footer{background:#1a0d16;color:#cdb9c6}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+footer .logo{font-size:26px}
+footer a{color:#fff}
+</style>
+<footer class="band">
+  <div class="wrap">
+    <div><div class="logo">TURIN-G</div><div>Presentado por Teslatron · Uruapan, Michoacán</div></div>
+    <div>WhatsApp 452 179 45 04 · lunes a viernes, 10:00 a 18:00 h<br>contacto@turin-g.com · soporte@turin-g.com<br>Distribuidor: Electrónica Michoacán, Uruapan</div>
+  </div>
+</footer>
+
+<script>
+{
+  // ===== Datos editables =====
+  // Datos SPEI: llénalos y aparecerán en la página. Si alguno queda vacío, se muestra "pídelos por WhatsApp".
+  const SPEI = { banco: "", titular: "", clabe: "" };
+  // Ligas de descarga: pon aquí la dirección del PDF y del APK cuando estén subidos (por ejemplo en turin-g.com).
+  const LINKS = { manual: "https://github.com/rmxorion-sketch/turin-g-web/releases/latest/download/Manual-TURIN-G.pdf", apk: "https://turin-g.com/app" };
+  const PACKS = [ { n: 20, p: 50 }, { n: 50, p: 100 }, { n: 100, p: 180 } ];
+  const WA = "https://wa.me/524521794504?text=";
+  // ============================
+
+  const fmt = x => "$" + (Number.isInteger(x) ? x.toLocaleString("es-MX") : x.toLocaleString("es-MX", { minimumFractionDigits: 2, maximumFractionDigits: 2 }));
+  document.getElementById("packs").innerHTML = PACKS.map(k => `
+    <div class="pack${k.top ? " top" : ""}">
+      <div class="n">${k.n}</div><div class="u">consultas</div>
+      <div class="c">${fmt(k.p)}</div><div class="e">${fmt(k.p / k.n)} por consulta</div>
+    </div>`).join("");
+
+  const rows = document.getElementById("spei-rows");
+  const ok = SPEI.banco && SPEI.titular && SPEI.clabe;
+  if (ok) {
+    rows.innerHTML = [["Banco", SPEI.banco], ["Titular", SPEI.titular], ["CLABE", SPEI.clabe]]
+      .map(([a, b]) => `<div class="row"><span>${a}</span><strong></strong></div>`).join("") +
+      '<button class="btn p" id="copy">Copiar CLABE</button>';
+    const vals = [SPEI.banco, SPEI.titular, SPEI.clabe];
+    rows.querySelectorAll("strong").forEach((s, i) => s.textContent = vals[i]);
+    const b = document.getElementById("copy");
+    b.addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(SPEI.clabe.replace(/\s/g, "")); b.textContent = "CLABE copiada"; }
+      catch (e) { b.textContent = "Cópiala a mano"; }
+      setTimeout(() => b.textContent = "Copiar CLABE", 2500);
+    });
+  } else {
+    rows.innerHTML = '<p style="margin:0 0 14px;color:var(--soft)">Escríbenos por WhatsApp y te mandamos los datos de la cuenta para tu transferencia.</p>' +
+      `<a class="btn p" href="${WA}Hola%2C%20me%20pasas%20los%20datos%20para%20transferencia%20SPEI%3F">Pedir datos de transferencia</a>`;
+  }
+
+  const setLink = (id, url, msg) => {
+    const a = document.getElementById(id);
+    if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener"; }
+    else { a.href = WA + encodeURIComponent(msg); a.textContent = "Pedirla por WhatsApp"; }
+  };
+  setLink("dl-manual", LINKS.manual, "Hola, me pueden mandar el manual de TURIN-G?");
+  setLink("dl-apk", LINKS.apk, "Hola, me pueden mandar la app de TURIN-G para Android?");
+  // Ideas que cambian en el celular del dibujo
+  const IDEAS = [["Que el LED se","prenda cuando","presione el botón"],["Un semáforo con","los 3 LEDs que","pite al cambiar"],["Que el carrito","avance más rápido","si giro la perilla"],["Un juego: gana","quien presione","primero su botón"]];
+  const idea = document.getElementById("idea");
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (still) document.querySelectorAll("svg").forEach(s => s.pauseAnimations && s.pauseAnimations());
+  let k = 0;
+  if (idea && !still) setInterval(() => { k = (k + 1) % IDEAS.length; idea.querySelectorAll("tspan").forEach((t, i) => t.textContent = IDEAS[k][i]); }, 4000);
+
+  // T-Bot asistente
+  const btn = document.getElementById("tb-btn"), panel = document.getElementById("tb-panel"), say = document.getElementById("tb-say");
+  const toggle = open => { panel.hidden = !open; say.hidden = open; btn.setAttribute("aria-expanded", open); };
+  btn.addEventListener("click", () => toggle(panel.hidden));
+  panel.querySelectorAll("a").forEach(a => a.addEventListener("click", () => toggle(false)));
+  addEventListener("keydown", e => { if (e.key === "Escape") toggle(false); });
+  setTimeout(() => { if (panel.hidden) say.hidden = true; }, 9000);
+}
+</script>
+</body>
+</html>
