@@ -33,18 +33,12 @@ h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
     <path id="tb-claw" d="M-17,-2 Q-17,-6 -13,-6 L13,-6 Q17,-6 17,-2 L21,20 Q21,24 17,24 L12,24 Q9,24 9,21 L8,11 L-8,11 L-9,21 Q-9,24 -12,24 L-17,24 Q-21,24 -21,20 Z"/>
   </defs>
   <ellipse cx="225" cy="412" rx="110" ry="8" fill="#000" opacity=".12"/>
-  <!-- brazo izquierdo -->
+  <!-- brazo izquierdo (hombro y codo) -->
   <g>
-    <path d="M160,302 C132,316 120,346 123,378" fill="none" stroke="#c9cbca" stroke-width="22" stroke-linecap="round"/>
-    <path d="M160,302 C132,316 120,346 123,378" fill="none" stroke="#e6e7e6" stroke-width="17" stroke-linecap="round"/>
+    <path d="M158,304 L132,336" stroke="#c9cbca" stroke-width="22" stroke-linecap="round"/><path d="M158,304 L132,336" stroke="#e6e7e6" stroke-width="16" stroke-linecap="round"/>
+    <path d="M132,336 L124,372" stroke="#c9cbca" stroke-width="22" stroke-linecap="round"/><path d="M132,336 L124,372" stroke="#e6e7e6" stroke-width="16" stroke-linecap="round"/>
     <use href="#tb-claw" transform="translate(123,384) rotate(4)" fill="#e6e7e6" stroke="#c9cbca" stroke-width="2.5"/>
-  </g>
-  <!-- brazo derecho (saluda de vez en cuando) -->
-  <g>
-    <path d="M292,292 C322,300 342,318 350,344" fill="none" stroke="#c9cbca" stroke-width="22" stroke-linecap="round"/>
-    <path d="M292,292 C322,300 342,318 350,344" fill="none" stroke="#e6e7e6" stroke-width="17" stroke-linecap="round"/>
-    <use href="#tb-claw" transform="translate(352,350) rotate(-14)" fill="#e6e7e6" stroke="#c9cbca" stroke-width="2.5"/>
-    <animateTransform attributeName="transform" type="rotate" values="0 292 292;0 292 292;-28 292 292;-14 292 292;-28 292 292;0 292 292" keyTimes="0;.55;.68;.76;.84;1" dur="5s" repeatCount="indefinite"/>
+    <circle cx="132" cy="336" r="11" fill="#eef0f0" stroke="#aeb4b5" stroke-width="2.5"/><circle cx="132" cy="336" r="3.5" fill="#aeb4b5"/><circle cx="158" cy="304" r="11" fill="#eef0f0" stroke="#aeb4b5" stroke-width="2.5"/><circle cx="158" cy="304" r="3.5" fill="#aeb4b5"/>
   </g>
   <!-- cuerpo -->
   <path d="M150,264 L278,238 Q287,236 288,245 L307,370 Q308,379 300,381 L248,395 Q240,397 232,395 L187,386 Q179,384 177,376 L153,281 Q151,272 150,264 Z" fill="url(#tb-b)" stroke="#aeb4b5" stroke-width="2.5" stroke-linejoin="round"/>
@@ -56,6 +50,17 @@ h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
   </g>
   <g stroke="#8f9190" stroke-width="2" stroke-linecap="round">
     <path d="M168,286 L176,278"/><path d="M262,263 L270,255"/><path d="M236,388 L244,380"/>
+  </g>
+  <!-- brazo derecho: saluda doblando hombro y codo -->
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="0 292 296;0 292 296;-60 292 296;-60 292 296;-60 292 296;0 292 296" keyTimes="0;.45;.55;.8;.9;1" dur="6s" repeatCount="indefinite"/>
+    <path d="M292,296 L326,326" stroke="#c9cbca" stroke-width="22" stroke-linecap="round"/><path d="M292,296 L326,326" stroke="#e6e7e6" stroke-width="16" stroke-linecap="round"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="0 326 326;0 326 326;-60 326 326;-10 326 326;-60 326 326;-10 326 326;0 326 326;0 326 326" keyTimes="0;.55;.6;.65;.7;.75;.8;1" dur="6s" repeatCount="indefinite"/>
+      <path d="M326,326 L348,354" stroke="#c9cbca" stroke-width="22" stroke-linecap="round"/><path d="M326,326 L348,354" stroke="#e6e7e6" stroke-width="16" stroke-linecap="round"/>
+      <use href="#tb-claw" transform="translate(352,360) rotate(-20)" fill="#e6e7e6" stroke="#c9cbca" stroke-width="2.5"/>
+    </g>
+    <circle cx="326" cy="326" r="11" fill="#eef0f0" stroke="#aeb4b5" stroke-width="2.5"/><circle cx="326" cy="326" r="3.5" fill="#aeb4b5"/><circle cx="292" cy="296" r="11" fill="#eef0f0" stroke="#aeb4b5" stroke-width="2.5"/><circle cx="292" cy="296" r="3.5" fill="#aeb4b5"/>
   </g>
   <!-- cabeza (forma del original, derecha) -->
   <g>
@@ -421,7 +426,7 @@ footer a{color:#fff}
 {
   // ===== Datos editables =====
   // Datos SPEI: llénalos y aparecerán en la página. Si alguno queda vacío, se muestra "pídelos por WhatsApp".
-  const SPEI = { banco: "", titular: "", clabe: "" };
+  const SPEI = { banco: "BBVA", titular: "Orion Xiuhcoatl Ramírez Medina", clabe: "012 528 01514586533 5" };
   // Ligas de descarga: pon aquí la dirección del PDF y del APK cuando estén subidos (por ejemplo en turin-g.com).
   const LINKS = { manual: "https://github.com/rmxorion-sketch/turin-g-web/releases/latest/download/Manual-TURIN-G.pdf", apk: "https://turin-g.com/app" };
   const PACKS = [ { n: 20, p: 50 }, { n: 50, p: 100 }, { n: 100, p: 180 } ];
