@@ -25,7 +25,7 @@ h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="tbot" viewBox="-10 -35 380 455">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="tbot" viewBox="0 -25 390 445">
   <defs>
     <linearGradient id="tb-h" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#fbfcfc"/><stop offset="1" stop-color="#d9dddd"/></linearGradient>
     <linearGradient id="tb-b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f7f7"/><stop offset="1" stop-color="#d6dada"/></linearGradient>
@@ -57,17 +57,20 @@ h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
   <g stroke="#8f9190" stroke-width="2" stroke-linecap="round">
     <path d="M168,286 L176,278"/><path d="M262,263 L270,255"/><path d="M236,388 L244,380"/>
   </g>
-  <!-- cabeza (estilo de la primera versión) -->
-  <g transform="translate(18 -38) scale(1.9)">
-    <path d="M86,48 L76,20" stroke="#9aa1a2" stroke-width="5" stroke-linecap="round"/>
-    <circle cx="74" cy="14" r="9" fill="#f4f5f5" stroke="#9aa1a2" stroke-width="4"/>
-    <circle cx="74" cy="14" r="3.5" fill="#e0218a"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
-    <path d="M30,52 Q28,40 42,38 L178,34 Q192,34 192,48 L182,118 Q180,136 162,137 L58,140 Q42,140 40,124 Z" fill="url(#tb-h)" stroke="#aeb4b5" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
-    <path d="M46,64 Q46,58 54,57 L168,53 Q176,53 175,61 L171,96 Q170,104 162,104 L60,106 Q52,106 51,99 Z" fill="url(#tb-v)" stroke="#a9afb0" stroke-width="2" vector-effect="non-scaling-stroke"/>
-    <path d="M58,62 L160,58" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/>
-    <g fill="#111">
-      <rect x="88" y="70" width="7" height="22" rx="3.5"><animate attributeName="height" values="22;22;2;22;22" keyTimes="0;.9;.94;.98;1" dur="4s" repeatCount="indefinite"/><animate attributeName="y" values="70;70;80;70;70" keyTimes="0;.9;.94;.98;1" dur="4s" repeatCount="indefinite"/></rect>
-      <rect x="128" y="68" width="7" height="22" rx="3.5"><animate attributeName="height" values="22;22;2;22;22" keyTimes="0;.9;.94;.98;1" dur="4s" repeatCount="indefinite"/><animate attributeName="y" values="68;68;78;68;68" keyTimes="0;.9;.94;.98;1" dur="4s" repeatCount="indefinite"/></rect>
+  <!-- cabeza (forma del original, derecha) -->
+  <g>
+    <path d="M229,50 L229,20" stroke="#aeb4b5" stroke-width="11" stroke-linecap="round"/>
+    <path d="M229,50 L229,20" stroke="#e6e8e8" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="229" cy="6" r="16" fill="url(#tb-h)" stroke="#aeb4b5" stroke-width="2.5"/>
+    <circle cx="223" cy="0" r="5" fill="#fff" opacity=".9"/>
+    <circle cx="229" cy="6" r="5" fill="#e0218a"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+    <path d="M96,64 L229,49 L362,64 Q377,66 375,81 L360,212 Q358,231 339,231 L119,231 Q100,231 98,212 L83,81 Q81,66 96,64 Z" fill="url(#tb-h)" stroke="#aeb4b5" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M92,170 L98,212 Q100,231 119,231 L339,231 Q358,231 360,212 L366,170 Q360,205 330,210 L128,210 Q98,205 92,170 Z" fill="#d6dada" opacity=".8"/>
+    <rect x="108" y="104" width="242" height="72" rx="30" fill="url(#tb-v)" stroke="#a9afb0" stroke-width="2.5"/>
+    <path d="M136,116 L322,116" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+    <g fill="#151515">
+      <rect x="195" y="128" width="9" height="26" rx="3"><animate attributeName="height" values="26;26;3;26;26" keyTimes="0;.9;.94;.98;1" dur="4s" repeatCount="indefinite"/><animate attributeName="y" values="128;128;140;128;128" keyTimes="0;.9;.94;.98;1" dur="4s" repeatCount="indefinite"/></rect>
+      <rect x="254" y="128" width="9" height="26" rx="3"><animate attributeName="height" values="26;26;3;26;26" keyTimes="0;.9;.94;.98;1" dur="4s" repeatCount="indefinite"/><animate attributeName="y" values="128;128;140;128;128" keyTimes="0;.9;.94;.98;1" dur="4s" repeatCount="indefinite"/></rect>
     </g>
   </g>
 </symbol></svg>
@@ -167,7 +170,7 @@ nav .btn{min-height:40px;padding:0 16px;flex:none}
 
 <style>
 .guide{display:grid;grid-template-columns:minmax(90px,150px) minmax(0,1fr);gap:clamp(14px,3vw,32px);align-items:center;margin-bottom:30px}
-.gbot{width:100%;height:auto;aspect-ratio:380/455;animation:float 3.4s ease-in-out infinite}
+.gbot{width:100%;height:auto;aspect-ratio:390/445;animation:float 3.4s ease-in-out infinite}
 @media(max-width:600px){.guide{grid-template-columns:minmax(0,1fr)}.gbot{width:96px}.bub::before{display:none}}
 .guide .lead{margin-bottom:14px}
 .bub{position:relative;background:var(--mg2);border-radius:16px;padding:14px 18px;max-width:36em}
@@ -185,7 +188,7 @@ nav .btn{min-height:40px;padding:0 16px;flex:none}
 <section class="band" id="como">
   <div class="wrap">
     <div class="guide">
-      <svg class="gbot" viewBox="-10 -35 380 455" aria-hidden="true"><use href="#tbot" x="-10" y="-35" width="380" height="455"/></svg>
+      <svg class="gbot" viewBox="0 -25 390 445" aria-hidden="true"><use href="#tbot" x="0" y="-25" width="390" height="445"/></svg>
       <div>
         <h2>Del texto al robot en tres pasos</h2>
         <p class="lead">No necesitas saber programar. Si ya programas, también puedes cargar tu propio código.</p>
@@ -272,7 +275,7 @@ nav .btn{min-height:40px;padding:0 16px;flex:none}
   <div class="wrap">
     <h2>Recarga tus consultas</h2>
     <p class="lead">Cada proyecto nuevo que crea la IA usa 1 consulta. La primera mejora de cada proyecto es gratis, y volver a cargar un proyecto guardado o de la Galería no gasta nada.</p>
-    <div class="tip"><svg viewBox="-10 -35 380 455" aria-hidden="true"><use href="#tbot" x="-10" y="-35" width="380" height="455"/></svg><p><b>Tip de T-Bot:</b> antes de pagar, copia tu código TG- en la pestaña Crear de la app. Así tu recarga llega al TURIN-G correcto.</p></div>
+    <div class="tip"><svg viewBox="0 -25 390 445" aria-hidden="true"><use href="#tbot" x="0" y="-25" width="390" height="445"/></svg><p><b>Tip de T-Bot:</b> antes de pagar, copia tu código TG- en la pestaña Crear de la app. Así tu recarga llega al TURIN-G correcto.</p></div>
     <div class="packs" id="packs"></div>
     <div class="how">
       <div>
@@ -391,7 +394,7 @@ details p{margin:0 0 18px;color:var(--soft)}
     <a id="tb-wa" href="https://wa.me/524521794504?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20TURIN-G">Hablar con una persona</a>
   </div>
   <div class="tb-say" id="tb-say">¡Hola! Soy T-Bot. ¿Te ayudo?</div>
-  <button class="tb-btn" id="tb-btn" aria-label="Abrir ayuda de T-Bot" aria-expanded="false" aria-controls="tb-panel"><svg viewBox="-10 -35 380 455"><use href="#tbot" x="-10" y="-35" width="380" height="455"/></svg></button>
+  <button class="tb-btn" id="tb-btn" aria-label="Abrir ayuda de T-Bot" aria-expanded="false" aria-controls="tb-panel"><svg viewBox="0 -25 390 445"><use href="#tbot" x="0" y="-25" width="390" height="445"/></svg></button>
 </div>
 
 <style>
